@@ -1,0 +1,39 @@
+body {
+    background: #fff7ed;
+    color: #7c2d12;
+}
+
+.navbar {
+    background: linear-gradient(135deg, #f59e0b, #ea580c) !important;
+}
+
+.navbar .nav-link {
+    color: #fff7ed !important;
+}
+
+.btn-primary {
+    background-color: #ea580c;
+    border-color: #ea580c;
+}
+
+.btn-primary:hover {
+    background-color: #c2410c;
+    border-color: #c2410c;
+}
+
+.table thead {
+    background-color: #fb923c;
+    color: white;
+}
+
+.form-control, .form-select, .form-textarea {
+    border: 1px solid #fdba74;
+}
+
+.alerta {
+    border: red 2px solid;
+}
+
+.correcto {
+    border: greenyellow 2px solid;
+}
